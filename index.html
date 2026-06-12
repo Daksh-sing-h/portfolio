@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daksh Singh — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">Daksh<span>.</span>Singh</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#experience">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="hero-eyebrow">Computer Science &amp; AI · IIIT-Delhi</div>
+  <h1>Daksh Singh</h1>
+  <p class="tagline">CS + AI undergrad at IIIT-Delhi | Medical Imaging · Bioinformatics ML · GenAI</p>
+  <div class="hero-buttons">
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="https://github.com/Daksh-sing-h" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+    <a href="https://www.linkedin.com/in/daksh-singh-017290201" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+  </div>
+</section>
+
+<section id="experience" class="fade-in">
+  <div class="section-head">
+    <span class="section-num">01</span>
+    <h2 class="section-title">Research</h2>
+  </div>
+  <div class="exp-header">
+    <h3 class="exp-title">Research Intern, SBI Lab — IIIT-Delhi</h3>
+    <span class="exp-date">Apr 2026 – Present</span>
+  </div>
+  <p class="exp-sub">Supervisor: Prof. Anubha Gupta, <a href="https://sbilab.iiitd.edu.in/" target="_blank" rel="noopener" class="exp-link">Signal &amp; Biomedical Imaging Lab</a></p>
+  <ul class="exp-list">
+    <li>Built end-to-end 3D MRI preprocessing pipeline for FLAIR lesion segmentation on a ~500-subject epilepsy cohort (HD-BET, ANTs, PyTorch)</li>
+    <li>Corrected voxel-grid and labeling errors affecting 370+ subjects</li>
+    <li>Benchmarked 3D U-Net and U-Net++ models against EPISURG benchmarks</li>
+  </ul>
+</section>
+
+<section id="projects" class="fade-in">
+  <div class="section-head">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Projects</h2>
+  </div>
+  <div class="projects-list">
+
+    <div class="project-item">
+      <div class="project-card-head">
+        <div class="project-title-row">
+          <a class="project-title-link" href="https://github.com/Daksh-sing-h/hackbio" target="_blank" rel="noopener">
+            <h3 class="project-title">AMR Resistance Prediction</h3>
+            <svg class="project-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+          </a>
+        </div>
+        <span class="project-date">Feb – Mar 2026</span>
+      </div>
+      <p class="project-desc">Genotype-to-phenotype ML pipeline on 1,000 E. coli genome assemblies (PATRIC dataset) — AUC 0.83, MCC 0.71 — with SHAP analysis for resistance gene interpretability.</p>
+      <div class="project-stack">
+        <span>Python</span>
+        <span>Scikit-learn</span>
+        <span>SHAP</span>
+        <span>Random Forest</span>
+      </div>
+      <div class="project-links">
+        <a class="live-demo" href="http://54.186.253.199" target="_blank" rel="noopener">
+          Live Demo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+    </div>
+
+    <a class="project-item" href="https://github.com/Daksh-sing-h/Dox-Q" target="_blank" rel="noopener">
+      <div class="project-card-head">
+        <div class="project-title-row">
+          <h3 class="project-title">doX-Q: Healthcare RAG System</h3>
+          <svg class="project-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </div>
+        <span class="project-date">Jul – Aug 2025</span>
+      </div>
+      <p class="project-desc">Document-grounded RAG system for healthcare PDFs with a hybrid retrieval pipeline (semantic + lexical fusion), grounding Llama 3.2 responses in cited evidence.</p>
+      <div class="project-stack">
+        <span>Python</span>
+        <span>SBERT</span>
+        <span>Llama 3.2</span>
+        <span>MySQL</span>
+      </div>
+    </a>
+
+    <a class="project-item" href="https://github.com/Daksh-sing-h/dbmsprototype" target="_blank" rel="noopener">
+      <div class="project-card-head">
+        <div class="project-title-row">
+          <h3 class="project-title">AgriConnect: Farmer–Consumer Marketplace</h3>
+          <svg class="project-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </div>
+        <span class="project-date">2026</span>
+      </div>
+      <p class="project-desc">Full-stack marketplace connecting farmers directly with consumers — order management, delivery tracking, dispute resolution, and government scheme listings, backed by a relational database with concurrency-safe order triggers.</p>
+      <div class="project-stack">
+        <span>FastAPI</span>
+        <span>React</span>
+        <span>SQL</span>
+        <span>Vite</span>
+      </div>
+    </a>
+
+    <a class="project-item" href="https://github.com/Daksh-sing-h/ERP-project" target="_blank" rel="noopener">
+      <div class="project-card-head">
+        <div class="project-title-row">
+          <h3 class="project-title">University ERP System</h3>
+          <svg class="project-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </div>
+        <span class="project-date">Nov 2025</span>
+      </div>
+      <p class="project-desc">Console-based ERP for university administration with role-based access for admins, instructors, and students — covering authentication, course/section management, and instructor assignment.</p>
+      <div class="project-stack">
+        <span>Java</span>
+        <span>OOP</span>
+        <span>Maven</span>
+      </div>
+    </a>
+
+    <a class="project-item" href="https://github.com/Daksh-sing-h/CO-project_" target="_blank" rel="noopener">
+      <div class="project-card-head">
+        <div class="project-title-row">
+          <h3 class="project-title">RISC-V Assembler &amp; Simulator</h3>
+          <svg class="project-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </div>
+        <span class="project-date">Feb 2025</span>
+      </div>
+      <p class="project-desc">Assembler and cycle-accurate simulator for a subset of the RISC-V instruction set — handles R-type, I-type, and S-type instructions and executes assembled binaries on a register-level model.</p>
+      <div class="project-stack">
+        <span>Python</span>
+        <span>Computer Architecture</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<section id="achievements" class="fade-in">
+  <div class="section-head">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Achievements</h2>
+  </div>
+  <div class="achievements">
+    <div class="achievement">
+      <div class="achievement-text">
+        <div class="achievement-title">Winner, India Innovates Hackathon 2026</div>
+        <div class="achievement-desc">AI cybersecurity solution — 1 of 15 winning teams from 25,000+ participants</div>
+      </div>
+      <span class="achievement-tag">Winner</span>
+    </div>
+    <div class="achievement">
+      <div class="achievement-text">
+        <div class="achievement-title">AIR 10, Goldman Sachs India Hackathon 2026</div>
+        <div class="achievement-desc">Ranked 10th among 15,000+ participants nationwide</div>
+      </div>
+      <span class="achievement-tag">AIR 10</span>
+    </div>
+    <div class="achievement">
+      <div class="achievement-text">
+        <div class="achievement-title">Top 1,500, Google The Big Code 2026</div>
+        <div class="achievement-desc">Placed in the top tier of Google's national coding competition</div>
+      </div>
+      <span class="achievement-tag">Top 1,500</span>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="fade-in">
+  <div class="section-head">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Skills</h2>
+  </div>
+  <dl class="skills-list">
+    <div class="skill-row">
+      <dt>AI / ML</dt>
+      <dd>Deep Learning, Computer Vision, NLP, Transformers, RAG, PyTorch, Scikit-learn, SHAP</dd>
+    </div>
+    <div class="skill-row">
+      <dt>Languages</dt>
+      <dd>Python, C++, Java, JavaScript</dd>
+    </div>
+    <div class="skill-row">
+      <dt>Tools</dt>
+      <dd>Git, Linux, Docker, MySQL</dd>
+    </div>
+  </dl>
+</section>
+
+<section id="contact" class="contact-section fade-in">
+  <div class="section-head">
+    <span class="section-num">05</span>
+    <h2 class="section-title">Contact</h2>
+  </div>
+  <p class="contact-lead">Open to research collaborations, internships, and interesting problems at the intersection of ML and biomedicine. Reach out at <a href="mailto:daksh24170@iiitd.ac.in">daksh24170@iiitd.ac.in</a>.</p>
+  <div class="contact-buttons">
+    <a href="mailto:daksh24170@iiitd.ac.in" class="btn btn-primary">Email Me</a>
+    <a href="https://github.com/Daksh-sing-h" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
+    <a href="https://www.linkedin.com/in/daksh-singh-017290201" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  <div>Daksh Singh · B.Tech CSAI, IIIT-Delhi · &copy; <span id="year"></span></div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
